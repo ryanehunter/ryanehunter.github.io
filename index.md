@@ -12,6 +12,10 @@ In the fall of 2026, I am on the job market.
 
 I work mainly in commutative algebra, with a focus on local cohomology and related invariants. Specifically, I am interested in describing positive characteristic singularities via the Frobenius morphism, with applications to the theory of D-modules. I highly value explicit computation and concrete examples. I also dabble in algebraic geometry and algebraic combinatorics.
 
+## Preprints and publications
+
+"Frobenius stability and the D-module structure of local cohomology", with Emily Witt, submitted and available on <a href="https://arxiv.org/abs/2612.02648" target="_blank">arxiv</a>.
+
 ## Where to Find Me
 
 My office is Snow 620. 
